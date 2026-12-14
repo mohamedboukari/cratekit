@@ -43,15 +43,15 @@
     ]
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@tauri-apps/cli": "^2.12.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@tauri-apps/cli": "^2.13.0",
     "husky": "^9.1.7",
-    "knip": "^6.45.1",
-    "lint-staged": "^17.6.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2007",
-    "prettier": "^3.10.1",
+    "knip": "^6.53.0",
+    "lint-staged": "^17.7.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "prettier": "^3.10.2",
     "typescript": "^7.0.2"
   }
 }
